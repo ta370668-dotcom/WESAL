@@ -1,0 +1,21 @@
+{
+  "name": "wesal",
+  "main": "./worker.js",
+  "compatibility_date": "2026-12-23",
+  "durable_objects": {
+    "bindings": [
+      {
+        "name": "WESAL",
+        "class_name": "WesalStore"
+      }
+    ]
+  },
+  "migrations": [
+    {
+      "tag": "v1",
+      "new_sqlite_classes": [
+        "WesalStore"
+      ]
+    }
+  ]
+}
